@@ -24,16 +24,14 @@ Prompt Refiner helps bridge the gap between what someone wants and what an AI ne
 Install using the [Skills CLI](https://skills.sh/):
 
 ```bash
-npx skills add YOUR_USERNAME/prompt-refiner-skill
+npx skills add hxgohxrr/prompt-refiner-skill
 ```
 
 Install specifically for Claude Code:
 
 ```bash
-npx skills add YOUR_USERNAME/prompt-refiner-skill -a claude-code
+npx skills add hxgohxrr/prompt-refiner-skill -a claude-code
 ```
-
-Replace `YOUR_USERNAME` with your GitHub username.
 
 ## Usage
 
